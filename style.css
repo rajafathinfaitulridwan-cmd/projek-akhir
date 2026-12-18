@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #000000;
+    background-image:
+    radial-gradient(circle at 85% 15%, rgba(0, 123, 255, 0.25) 0%, transparent 45%),
+    radial-gradient(circle at 20% 80%, rgba(127, 255, 212, 0.15) 0%, transparent 40%);
+    background-attachment: fixed;
+    font-family: sans-serif;
+}
+h1, h2, p, .perkenalan {
+    color: white;
+    text-align: center;
+}
+h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+.perkenalan {
+    background-color: rgba(0, 123, 255, 0.25);
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 700px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+#about img {
+    border-radius: 12px;
+    object-fit: cover;
+}
+section {
+    margin-left: 150px;
+    padding: 80px 40px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+section:target {
+    animation: fadeIn 0.8s ease;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#skills ul {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+#skills .skill-item {
+    width: 240px;
+    background-color: #00d1b2;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease;
+}
+#skills .skill-item:hover {
+    transform: translateY(-6px);
+}
+#skills .skill-item li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+#skills .skill-item img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    padding: 16px;
+    background-color: #ffffff;
+    margin-bottom: 12px;
+}
+#skills .skill-item p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+    padding: 0 18px 20px 18px;
+}
+#skills .skill-info {
+    background-color: #00d1b2;
+    padding: 20px 18px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#skills .skill-info h3 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+#skills .skill-info p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+#certificates ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+#certificates ul li img {
+    width: 240px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.25s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+#certificates ul li img:hover {
+    transform: translateY(-4px);
+}
+#contact ul {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    list-style: none;
+    align-items: center;
+}
+#contact ul li {
+    display: flex;
+    align-items: center;
+    background-color: #009e8c;
+    border-radius: 18px;
+    padding: 10px 28px 10px 12px;
+    min-width: 300px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+#contact ul li:hover {
+    transform: translateY(-3px);
+    background-color: #00b8a3;
+}
+#contact ul li img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+#contact ul li span {
+    flex: 1;
+    text-align: center;
+}
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 130px;
+    z-index: 1;
+    background-color: darkblue;
+    overflow-x: hidden;
+    padding-top: 15px;
+    transition: 0.6s ease;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.sidebar ul {
+    position: relative;
+    height: 97vh;
+}
+.sidebar ul li {
+    list-style: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    margin: 4px 0;
+    padding-left: 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 500;
+}
+.sidebar ul li:hover {
+    background-color: aquamarine;
+    transition: 0.3s ease;
+}
+.sidebar ul li a {
+    position: relative;
+    display: flex;
+    width: 100%;
+    white-space: nowrap;
+    text-decoration: none;
+    color: white;
+}
+.sidebar ul li:hover a {
+    color: darkblue;
+}
